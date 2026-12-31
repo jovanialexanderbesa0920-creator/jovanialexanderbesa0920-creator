@@ -1,6 +1,6 @@
 # Hola, soy Jovani Benavides 👋
 
-**Data Analyst & AI Engineer** en Casa Toro · Cofundador de **Atreum Tech** · Ingeniero Mecánico (Pontificia Universidad Javeriana) · Bogotá, Colombia
+**Líder de Proyectos de IA** en Casa Toro · Cofundador de **Atreum Tech** · Ingeniero Mecánico (Pontificia Universidad Javeriana) · Bogotá, Colombia
 
 Convierto procesos manuales en automatizaciones y tableros que la gente realmente usa: datos, IA aplicada y producto.
 
