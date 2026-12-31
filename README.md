@@ -6,7 +6,8 @@ Convierto procesos manuales en automatizaciones y tableros que la gente realment
 
 ## En qué trabajo
 - Análisis de datos y tableros con **Power BI**, **SQL** y **Python**
-- Agentes, skills y bots RPA con **Claude**, **Microsoft Copilot**, **Power Automate** y **Python**
+- Agentes, skills y bots RPA con **Claude**, **Microsoft Copilot**, **Amazon Quick**, **Power Automate** y **Python**
+- Servidores **MCP** para que un agente consulte y opere sistemas sin API, con confirmación de una persona, y lectura de documentos con **OCR**
 - Productos de software en **Atreum Tech**: auditorías digitales, asistentes con IA para restaurantes, apps de gestión para barberías y conjuntos residenciales
 - Visión por computador (**YOLOv11**) aplicada a una máquina CNC: mi tesis estimó la rugosidad de piezas con un error medio inferior a 0,3 µm
 
